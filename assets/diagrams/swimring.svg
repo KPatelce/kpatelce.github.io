@@ -1,0 +1,65 @@
+<svg id="d19ef8-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<title>PN-08 swimring schematic</title>
+<desc>Block diagram of a swimring node: cache, ring and SWIM layers above a transport mux, which runs over UDP or a simulated network. Readouts show quorum N/W/R 3/2/2 and an 80% coverage gate.</desc>
+<defs>
+<pattern id="d19ef8-minor" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0 L0 0 0 16" fill="none" stroke="#0c0d0f" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="d19ef8-major" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0 L0 0 0 80" fill="none" stroke="#0c0d0f" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="d19ef8-ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+<path d="M0,0 L6,3 L0,6 z" fill="#0c0d0f" fill-opacity="0.8"/>
+</marker>
+<marker id="d19ef8-ahr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+<path d="M0,0 L6,3 L0,6 z" fill="#1f3bf2"/>
+</marker>
+</defs>
+<style>
+    #d19ef8-svg text {font-family:"Red Hat Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:0.06em;fill:#0c0d0f;text-transform:uppercase}</style>
+<rect x="0" y="0" width="640" height="360" fill="#fbfbf9"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#d19ef8-minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#d19ef8-major)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#0c0d0f" stroke-opacity="0.5" stroke-width="1"/>
+<text x="28" y="32" font-size="10">PN-08 · SWIMRING · SWIM + LIFEGUARD MEMBERSHIP, RING &amp; QUORUM CACHE</text>
+
+<rect x="200" y="56" width="424" height="230" fill="none" stroke="#0c0d0f" stroke-opacity="0.5" stroke-dasharray="4 3" stroke-width="1"/>
+<text x="212" y="72" font-size="9" fill-opacity="0.7">SWIMRING.NODE</text>
+
+<rect x="216" y="90" width="180" height="56" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="228" y="112">CACHE.NODE</text>
+<text x="228" y="128" font-size="9" fill-opacity="0.7">QUORUM · LWW · REPAIR</text>
+
+<rect x="432" y="90" width="176" height="56" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="444" y="112">RING.RING</text>
+<text x="444" y="128" font-size="9" fill-opacity="0.7">VIRTUAL NODES</text>
+
+<rect x="216" y="180" width="180" height="56" fill="#fbfbf9" stroke="#1f3bf2" stroke-width="1"/>
+<text x="228" y="202">SWIM+LIFEGUARD</text>
+<text x="228" y="220" font-size="9" fill-opacity="0.7">PROBE · SUSPECT · GOSSIP</text>
+
+<rect x="432" y="180" width="176" height="24" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.5" stroke-width="1"/>
+<text x="444" y="196" font-size="9">N/W/R <tspan fill="#1f3bf2">3/2/2</tspan></text>
+<rect x="432" y="212" width="176" height="24" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.5" stroke-width="1"/>
+<text x="444" y="228" font-size="9">COVERAGE GATE <tspan fill="#1f3bf2">&#8805;80%</tspan></text>
+
+<rect x="216" y="252" width="384" height="24" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="228" y="268">TRANSPORT.MUX · 1-BYTE CHANNEL</text>
+
+<rect x="216" y="312" width="124" height="32" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="228" y="332">UDP SOCKET</text>
+<rect x="352" y="312" width="124" height="32" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="364" y="332">SIM.HOST</text>
+<rect x="488" y="312" width="120" height="32" fill="#fbfbf9" stroke="#0c0d0f" stroke-opacity="0.7" stroke-width="1"/>
+<text x="500" y="332">SIM.NETWORK</text>
+
+<line x1="396" y1="118" x2="430" y2="118" stroke="#0c0d0f" stroke-opacity="0.8" stroke-width="1" marker-end="url(#d19ef8-ah)"/>
+<line x1="306" y1="180" x2="306" y2="148" stroke="#1f3bf2" stroke-width="1" marker-end="url(#d19ef8-ahr)"/>
+<text x="312" y="168" font-size="8" fill-opacity="0.7">EVENTS</text>
+<path d="M216 130 H208 V264 H215" fill="none" stroke="#0c0d0f" stroke-opacity="0.8" stroke-width="1" marker-end="url(#d19ef8-ah)"/>
+<line x1="306" y1="236" x2="306" y2="251" stroke="#1f3bf2" stroke-width="1" marker-end="url(#d19ef8-ahr)"/>
+<line x1="260" y1="276" x2="260" y2="311" stroke="#0c0d0f" stroke-opacity="0.8" stroke-width="1" marker-end="url(#d19ef8-ah)"/>
+<line x1="414" y1="276" x2="414" y2="311" stroke="#0c0d0f" stroke-opacity="0.8" stroke-width="1" marker-end="url(#d19ef8-ah)"/>
+<line x1="476" y1="328" x2="487" y2="328" stroke="#0c0d0f" stroke-opacity="0.8" stroke-width="1" marker-end="url(#d19ef8-ah)"/>
+</svg>
